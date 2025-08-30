@@ -35,7 +35,7 @@ int main()
  }
  int s,d;
  cin>>s>>d;
- memset(vis,0,sizeof(vis));
+ memset(vis,false,sizeof(vis));
  bfs(s);
  if(vis[d]==false){
     cout<<"they are not connected"<<endl;
